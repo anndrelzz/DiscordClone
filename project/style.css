@@ -1,0 +1,178 @@
+:root {
+    --bg-darker: #202225;
+    --bg-dark: #2f3136;
+    --bg-medium: #36393f;
+    --bg-light: #40444b;
+    --text-primary: #dcddde;
+    --text-secondary: #72767d;
+    --accent-blue: #5865f2;
+    --accent-green: #3ba55c;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+}
+
+.discord-container {
+    display: flex;
+    height: 100%;
+}
+
+/* Barra de Servidores */
+.server-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 72px;
+    background-color: var(--bg-darker);
+    padding: 12px 0;
+    overflow-y: auto;
+}
+
+.server-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 8px;
+    transition: border-radius 0.2s, background-color 0.2s;
+    cursor: pointer;
+}
+
+.server-icon:hover {
+    border-radius: 35%;
+    background-color: var(--accent-blue);
+}
+
+.server-icon.active {
+    border-radius: 35%;
+    background-color: var(--accent-blue);
+}
+
+.server-add {
+    background-color: var(--accent-green);
+    color: white;
+}
+
+/* Barra de Canais */
+.channel-list {
+    width: 240px;
+    background-color: var(--bg-dark);
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.channel-header {
+    height: 50px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--bg-light);
+}
+
+.channel-container {
+    padding: 10px;
+}
+
+.channel {
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: background-color 0.2s;
+}
+
+.channel:hover {
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+}
+
+.channel.active {
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+}
+
+/* Área de Chat */
+.chat-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-medium);
+}
+
+.chat-header {
+    height: 50px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--bg-dark);
+}
+
+.message-list {
+    flex-grow: 1;
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.message {
+    margin-bottom: 16px;
+}
+
+.message-author {
+    font-weight: bold;
+    color: var(--accent-blue);
+    margin-bottom: 4px;
+}
+
+.message-text {
+    word-wrap: break-word;
+}
+
+/* Input do Chat */
+.chat-input-container {
+    padding: 16px;
+    border-top: 1px solid var(--bg-dark);
+    display: flex;
+    background-color: var(--bg-medium);
+}
+
+#message-input {
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+    outline: none;
+}
+
+#send-button {
+    padding: 10px 16px;
+    margin-left: 10px;
+    background-color: var(--accent-blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#send-button:hover {
+    background-color: #4b55e3;
+}

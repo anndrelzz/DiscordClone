@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clone Discord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="discord-container">
+
+        <div class="server-list">
+            <div class="server-icon server-home">D</div>
+            <div class="server-icon active">P</div>
+            <div class="server-icon">L</div>
+            <div class="server-icon server-add">+</div>
+        </div>
+
+        <div class="channel-list">
+            <div class="channel-header">
+                <h3>Servidor Fictício</h3>
+            </div>
+            <div class="channel-container">
+                <div class="channel active">
+                    # geral
+                </div>
+                <div class="channel">
+                    # anuncios
+                </div>
+                <div class="channel">
+                    # memes
+                </div>
+                <div class="channel">
+                    # voz-geral
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-area">
+            <div class="chat-header">
+                <h2># geral</h2>
+            </div>
+            <div class="message-list" id="message-list">
+                <div class="message">
+                    <div class="message-author">Usuário Exemplo</div>
+                    <div class="message-text">Olá, seja bem-vindo(a) ao servidor!</div>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="message-input" placeholder="Enviar uma mensagem para #geral">
+                <button id="send-button">Enviar</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
